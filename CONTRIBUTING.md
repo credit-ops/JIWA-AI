@@ -13,4 +13,4 @@ Please avoid adding real credentials, personal recordings, screenshots of privat
 Python checks: `python -m unittest discover -s tests -v`.
 JavaScript checks: `node --test tests/voice.test.cjs tests/ui.test.cjs`.
 
-Licensing is pending owner approval. Do not treat the source as openly licensed until a LICENSE file has been adopted.
+JIWA is licensed under the [MIT License](LICENSE). Contributions are intended to be shared under that license.

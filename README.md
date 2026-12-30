@@ -90,3 +90,7 @@ Official API reference for the retained adapter:
 - https://developers.openai.com/api/docs/guides/speech-to-text
 - https://developers.openai.com/api/docs/models/gpt-5.4-mini
 - https://developers.openai.com/api/docs/models/gpt-transcribe
+
+## License
+
+JIWA is licensed under the [MIT License](LICENSE).

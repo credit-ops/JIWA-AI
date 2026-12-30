@@ -1,0 +1,27 @@
+# Local credentials and configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json
+# Local caches and build artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+.pytest_cache/
+dist/
+build/
+*.log
+# Captured user media (never commit)
+*.wav
+*.webm
+*.mp3
+*.jpg
+*.jpeg
+*.png

@@ -1,0 +1,65 @@
+test_english_time_transcripts (test_jiwa.TestActions.test_english_time_transcripts) ... ok
+test_hinglish_chrome_and_search (test_jiwa.TestActions.test_hinglish_chrome_and_search) ... ok
+test_non_windows_guard (test_jiwa.TestActions.test_non_windows_guard) ... ok
+test_not_shell (test_jiwa.TestActions.test_not_shell) ... ok
+test_original_commands (test_jiwa.TestActions.test_original_commands) ... ok
+test_search_is_data (test_jiwa.TestActions.test_search_is_data) ... ok
+test_time_is_not_generic_intent (test_jiwa.TestActions.test_time_is_not_generic_intent) ... ok
+test_window_selection (test_jiwa.TestActions.test_window_selection) ... ok
+test_http_origin_token_and_page (test_jiwa.TestHTTP.test_http_origin_token_and_page) ... ok
+test_only_explicit_assets (test_jiwa.TestHTTP.test_only_explicit_assets) ... ok
+test_missing_key (test_jiwa.TestProvider.test_missing_key) ... ok
+test_payload_and_audio (test_jiwa.TestProvider.test_payload_and_audio) ... ok
+test_ai_proposal_needs_approval (test_jiwa.TestSession.test_ai_proposal_needs_approval) ... ok
+test_approval_required_and_one_time (test_jiwa.TestSession.test_approval_required_and_one_time) ... ok
+test_cancel_and_expiry (test_jiwa.TestSession.test_cancel_and_expiry) ... ok
+test_cancel_invalidates_inflight_ai_proposal (test_jiwa.TestSession.test_cancel_invalidates_inflight_ai_proposal) ... ok
+test_hinglish_search_needs_exact_preview_and_one_time_approval (test_jiwa.TestSession.test_hinglish_search_needs_exact_preview_and_one_time_approval) ... ok
+test_media_validation_and_key_clear (test_jiwa.TestSession.test_media_validation_and_key_clear) ... ok
+test_no_provider_without_consent (test_jiwa.TestSession.test_no_provider_without_consent) ... ok
+test_restart_rejects_late_transcript (test_jiwa.TestSession.test_restart_rejects_late_transcript) ... ok
+test_screen_consent_and_history (test_jiwa.TestSession.test_screen_consent_and_history) ... ok
+test_smart_route_is_pure_and_local_time_offline (test_jiwa.TestSession.test_smart_route_is_pure_and_local_time_offline) ... ok
+test_stale_window (test_jiwa.TestSession.test_stale_window) ... ok
+test_start_again_requires_reset (test_jiwa.TestSession.test_start_again_requires_reset) ... ok
+test_stop_clears_state (test_jiwa.TestSession.test_stop_clears_state) ... ok
+test_stop_invalidates_inflight_response (test_jiwa.TestSession.test_stop_invalidates_inflight_response) ... ok
+test_transcript_never_runs_command (test_jiwa.TestSession.test_transcript_never_runs_command) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 1.049s
+
+OK
+✔ actual UI: hung first microphone permission; Stop, restart, late stream does not record (19.136772ms)
+✔ actual UI: hide while permission pending; visibility restore and late stream are safe (3.811534ms)
+✔ actual UI: hold and release before pending permission resolves (4.069636ms)
+✔ actual UI: record, review, deny transcription, explicitly consent, edit transcript, approve Chrome separately (8.909678ms)
+✔ actual UI: smart English time uses no AI consent, response spoken locally not remote (9.369225ms)
+✔ actual UI: AI consent separate from transcription; cancel retains text; approve sends once (5.363015ms)
+✔ actual UI: tab hidden during consent cancels transfer and clears media (5.635988ms)
+✔ actual UI: successful hold-to-talk release creates clip, no upload (4.248046ms)
+✔ actual UI: Hinglish Google search shows exact preview and cancellation does not execute (9.463567ms)
+✔ recording finishes; clip only after explicit release and final data event (3.535306ms)
+✔ release while permission pending: late stream is stopped, no recording or clip (0.365884ms)
+✔ stop-session then restart: stale first permission resolving during second request cannot clear it (1.152346ms)
+✔ hide/restart and late first stream after new recorder starts: fresh stream remains intact (0.290751ms)
+✔ late rejection from prior permission does not affect the restarted session (0.960065ms)
+✔ hide while actively recording discards audio, stops tracks and old queued events (1.115459ms)
+✔ hide while finalizing prevents a delayed onstop from creating a clip (1.112946ms)
+✔ double start does not start a second media request; denial returns idle (0.438093ms)
+✔ timer finishes the recording and size limit discards oversized data (0.594821ms)
+✔ unexpected recorder stop is discarded and returns idle (3.035419ms)
+ℹ tests 19
+ℹ suites 0
+ℹ pass 19
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 403.310673
+
+Environment: Linux, Python 3.12.16, Node 24.24.0.
+PASS: Python and JS syntax; static HTML ID references.
+PASS: 27 backend + 19 JS tests = 46 automated tests. JS tests simulate media and browser DOM/network; not a real browser or hardware.
+BLOCKED: Real browser smoke test: Chromium browser executable missing (system wrapper and Playwright cache checked).
+NOT RUN: Actual Windows 10/11, Python 3.15.3, real microphone permissions/capture, screen capture, voice playback, Win32 actions, OpenAI live endpoints.
